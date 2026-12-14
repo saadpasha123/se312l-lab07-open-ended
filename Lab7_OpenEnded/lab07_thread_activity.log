@@ -1,0 +1,29 @@
+[LOG] Producer thread START
+[LOG] Consumer thread START
+[LOG] Produced item #1 (buffer size=1)
+[LOG] Notified waiting consumers
+[LOG] Consumed item #1 (remaining=0)
+[LOG] Notified waiting producers
+[LOG] Produced item #2 (buffer size=1)
+[LOG] Notified waiting consumers
+[LOG] Consumed item #2 (remaining=0)
+[LOG] Notified waiting producers
+[LOG] Produced item #3 (buffer size=1)
+[LOG] Notified waiting consumers
+[LOG] Produced item #4 (buffer size=2)
+[LOG] Notified waiting consumers
+[LOG] Consumed item #3 (remaining=1)
+[LOG] Notified waiting producers
+[LOG] Produced item #5 (buffer size=2)
+[LOG] Notified waiting consumers
+[LOG] Consumed item #4 (remaining=1)
+[LOG] Notified waiting producers
+[LOG] Produced item #6 (buffer size=2)
+[LOG] Notified waiting consumers
+[LOG] Producer thread STOP
+[LOG] Consumed item #5 (remaining=1)
+[LOG] Notified waiting producers
+[LOG] Consumed item #6 (remaining=0)
+[LOG] Notified waiting producers
+[LOG] Consumer thread STOP
+[LOG] Main thread STOP - all producer/consumer work complete
